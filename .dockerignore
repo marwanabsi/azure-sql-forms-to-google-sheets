@@ -1,0 +1,11 @@
+.env
+.env.*
+credentials/
+.git/
+.vscode/
+.venv/
+__pycache__/
+*.pyc
+tests/
+*.md
+*.log

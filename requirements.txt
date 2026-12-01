@@ -1,0 +1,8 @@
+prefect>=3.6.17
+prefect-sqlalchemy>=0.6.1
+SQLAlchemy>=2.0
+pyodbc>=5.0
+google-api-python-client>=2.0
+google-auth>=2.0
+python-dotenv>=1.0
+tzdata>=2024.1
